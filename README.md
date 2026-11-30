@@ -15,6 +15,8 @@ The normalizing flow in this project has been trained on initial conditions from
 
 ## Verification results
 
+**[All generated candidates and verification results](results/generated_candidates/)** — all six 1,000-candidate campaigns, earlier pilot results, and saved generation exports. Full-precision CSV data, updated 30 November 2026.
+
 **[Top ten candidates from Models 1–4](results/new_candidates/)** — original, period-search and independent confirmation errors, with a [full-precision CSV](results/new_candidates/top10_first_four_models.csv). Updated 25 November 2026.
 
 [Download the final result tables](results/): [catalogue IC](results/original_initial_conditions/verification_original_ic_completed.csv) and [new candidates](results/new_candidates/new_candidates_final_results.csv).
